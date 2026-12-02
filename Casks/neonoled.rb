@@ -1,6 +1,6 @@
 cask "neonoled" do
   version "0.2.0"
-  sha256 "a0a772c2ad37e3568dec6a9f905745467ad2477655042b818f3668f577e52f17"
+  sha256 "50016289fa3afa187e886d0b2da0c99e283d94be61b9aeb9581ba62d108c9fcb"
 
   url "https://github.com/knowlesy/homebrew-tap/releases/download/neonoled-v#{version}/NeonOLED-#{version}.zip"
   name "NeonOLED"
@@ -21,6 +21,10 @@ cask "neonoled" do
       1. Open NeonOLEDWallpaperHost once, so macOS registers the wallpaper.
       2. Quit and reopen System Settings, go to Wallpaper, and pick a scene
          in the NeonOLED section.
+
+    The first few minutes are slow, once: each scene is drawn live while its
+    video is made in the background, then it switches to the video by itself.
+    The videos take about 530 MB for the four scenes on one screen size.
 
     Before uninstalling, choose a different wallpaper first.
 
