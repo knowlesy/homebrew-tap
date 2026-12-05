@@ -1,6 +1,6 @@
 cask "neonoled" do
   version "0.2.0"
-  sha256 "50016289fa3afa187e886d0b2da0c99e283d94be61b9aeb9581ba62d108c9fcb"
+  sha256 "2c7c15996cf11bf52196a29be7dd51f53cff3a771202a5fd13716844a7c39f11"
 
   url "https://github.com/knowlesy/homebrew-tap/releases/download/neonoled-v#{version}/NeonOLED-#{version}.zip"
   name "NeonOLED"
@@ -24,7 +24,7 @@ cask "neonoled" do
 
     The first few minutes are slow, once: each scene is drawn live while its
     video is made in the background, then it switches to the video by itself.
-    The videos take about 530 MB for the four scenes on one screen size.
+    The videos take several hundred MB for the five scenes on one screen size.
 
     Before uninstalling, choose a different wallpaper first.
 
