@@ -16,5 +16,13 @@ Neon live wallpaper for OLED screens (macOS 26 or later):
 brew install --cask knowlesy/tap/neonoled
 ```
 
+### mini-keys
+
+Menu-bar app (ThreeButton) and the `padctl` and `usbwatch` tools for a cheap 3-key USB macro pad (Apple silicon, macOS 14 or later):
+
+```bash
+brew install --cask knowlesy/tap/mini-keys
+```
+
 ## Contributing
 Please see the `CODEOWNERS` file. Contributions are welcome!
