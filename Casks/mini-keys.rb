@@ -17,7 +17,10 @@ cask "mini-keys" do
 
   uninstall quit: "local.threebutton"
 
-  zap trash: "~/Library/Application Support/ThreeButton"
+  zap trash: [
+    "~/Library/Application Support/ThreeButton",
+    "~/Library/Preferences/local.threebutton.plist",
+  ]
 
   caveats <<~EOS
     ThreeButton listens for F16, F17 and F18. Set the pad to send them first
@@ -27,8 +30,8 @@ cask "mini-keys" do
 
     Permissions:
       - Keyboard shortcut steps need Accessibility access for ThreeButton.
-      - usbwatch needs Input Monitoring for your terminal; blocking a
-        keyboard interface also needs sudo.
+      - usbwatch needs Input Monitoring for your terminal. Blocking a
+        keyboard interface fails as a normal user; sudo may work (untested).
 
     The app and tools are ad-hoc signed and not notarised, so macOS will ask
     you to allow them the first time (System Settings > Privacy & Security).
