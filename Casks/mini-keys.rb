@@ -1,6 +1,6 @@
 cask "mini-keys" do
-  version "0.1.0"
-  sha256 "511c267ea1fbd1fe13d3297b9d0b6224ff9e3b17203d67f53fef5ae970407e96"
+  version "0.2.0"
+  sha256 "a9c0d2153a85711cc9eb34e3b39cbc1703de8826a09ca0642844771a14cc33c2"
 
   url "https://github.com/knowlesy/homebrew-tap/releases/download/mini-keys-v#{version}/mini-keys-#{version}.zip"
   name "mini-keys"
