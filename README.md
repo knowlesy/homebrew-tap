@@ -1,8 +1,12 @@
-# Homebrew Tap for MacMic
+# knowlesy's Homebrew tap
 
-This is the official Homebrew Tap for installing [MacMic](https://github.com/knowlesy/mac-mic).
+Mac apps you can install with [Homebrew](https://brew.sh): MacMic, NeonOLED, k-notify and mini-keys.
 
-## Installation
+## Apps
+
+### MacMic
+
+10-band audio equalizer and recorder:
 
 ```bash
 brew install --cask knowlesy/tap/macmic
