@@ -16,7 +16,7 @@ brew install --cask knowlesy/tap/macmic
 
 ### NeonOLED
 
-Neon live wallpaper for OLED screens (macOS 26 or later):
+Neon live wallpapers for OLED screens (macOS 26 or later):
 
 ```bash
 brew install --cask knowlesy/tap/neonoled
