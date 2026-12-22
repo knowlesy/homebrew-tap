@@ -27,8 +27,8 @@ brew install --cask knowlesy/tap/neonoled
 | <img src="docs/screenshots/neonoled-orbit-dial.jpg" width="300" alt="Orbit Dial: neon rings and marks on black"> | <img src="docs/screenshots/neonoled-aurora-wireframe.jpg" width="300" alt="Aurora Wireframe: a rippling neon grid under an aurora"> |
 | **Amber Ring** | **Edge Runner** |
 | <img src="docs/screenshots/neonoled-amber-ring.jpg" width="300" alt="Amber Ring: an orange ring in fine grey linework"> | <img src="docs/screenshots/neonoled-edge-runner.jpg" width="300" alt="Edge Runner: a light lapping the edge of the screen"> |
-| **Beach Cats** | |
-| <img src="docs/screenshots/neonoled-beach-cats.jpg" width="300" alt="Beach Cats: two pixel-art cats on a towel by the sea"> | |
+| **Beach Cats** | **Spectrum Peaks** |
+| <img src="docs/screenshots/neonoled-beach-cats.jpg" width="300" alt="Beach Cats: two pixel-art cats on a towel by the sea"> | <img src="docs/screenshots/neonoled-spectrum-peaks.jpg" width="300" alt="Spectrum Peaks: rainbow bars mirrored in dark water"> |
 
 ### k-bar
 
