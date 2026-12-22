@@ -1,6 +1,6 @@
 # knowlesy's Homebrew tap
 
-Mac apps you can install with [Homebrew](https://brew.sh): MacMic, NeonOLED, k-notify and mini-keys.
+Mac apps you can install with [Homebrew](https://brew.sh): MacMic, NeonOLED, k-bar, k-notify and mini-keys.
 
 ## Apps
 
@@ -29,6 +29,18 @@ brew install --cask knowlesy/tap/neonoled
 | <img src="docs/screenshots/neonoled-amber-ring.jpg" width="300" alt="Amber Ring: an orange ring in fine grey linework"> | <img src="docs/screenshots/neonoled-edge-runner.jpg" width="300" alt="Edge Runner: a light lapping the edge of the screen"> |
 | **Beach Cats** | |
 | <img src="docs/screenshots/neonoled-beach-cats.jpg" width="300" alt="Beach Cats: two pixel-art cats on a towel by the sea"> | |
+
+### k-bar
+
+Hides menu bar icons and lists them in a dropdown, with each app's own options (Apple silicon, macOS 26 or later). The app is called TopbarDrop:
+
+```bash
+brew install --cask knowlesy/tap/k-bar
+```
+
+| The dropdown | Options |
+| --- | --- |
+| <img src="docs/screenshots/k-bar-dropdown.png" width="240" alt="k-bar: the dropdown listing hidden menu bar apps"> | <img src="docs/screenshots/k-bar-options.png" width="300" alt="k-bar: the Options window with a tick box for each app"> |
 
 ### k-notify
 
