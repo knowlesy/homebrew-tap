@@ -18,15 +18,13 @@ brew install --cask knowlesy/tap/neonoled
 
 ### k-notify
 
-Menu bar battery and mic alerts for Bluetooth mice, keyboards and headsets.
-It runs inside Hammerspoon:
+Menu bar battery and mic alerts for Bluetooth mice, keyboards and headsets (Apple silicon, macOS 13 or later):
 
 ```bash
-brew install --cask hammerspoon
-brew install knowlesy/tap/k-notify
+brew install --cask knowlesy/tap/k-notify
 ```
 
-Then follow the steps `brew` prints to load it from `~/.hammerspoon/init.lua`.
+Version 0.1.0 ran inside Hammerspoon. If you have it, run `brew uninstall --formula k-notify` first.
 
 ### mini-keys
 
