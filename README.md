@@ -1,32 +1,46 @@
-# Homebrew Tap for MacMic
+# knowlesy's Homebrew tap
 
-This is the official Homebrew Tap for installing [MacMic](https://github.com/knowlesy/mac-mic).
+Mac apps you can install with [Homebrew](https://brew.sh): MacMic, NeonOLED, k-notify and mini-keys.
 
-## Installation
+## Apps
+
+### MacMic
+
+10-band audio equalizer and recorder:
 
 ```bash
 brew install --cask knowlesy/tap/macmic
 ```
 
+<img src="docs/screenshots/macmic.png" width="240" alt="MacMic: a live equalizer with Record and Play buttons">
+
 ### NeonOLED
 
-Neon live wallpaper for OLED screens (macOS 26 or later):
+Neon live wallpapers for OLED screens (macOS 26 or later):
 
 ```bash
 brew install --cask knowlesy/tap/neonoled
 ```
 
+| Orbit Dial | Aurora Wireframe |
+| --- | --- |
+| <img src="docs/screenshots/neonoled-orbit-dial.jpg" width="300" alt="Orbit Dial: neon rings and marks on black"> | <img src="docs/screenshots/neonoled-aurora-wireframe.jpg" width="300" alt="Aurora Wireframe: a rippling neon grid under an aurora"> |
+| **Amber Ring** | **Edge Runner** |
+| <img src="docs/screenshots/neonoled-amber-ring.jpg" width="300" alt="Amber Ring: an orange ring in fine grey linework"> | <img src="docs/screenshots/neonoled-edge-runner.jpg" width="300" alt="Edge Runner: a light lapping the edge of the screen"> |
+| **Beach Cats** | |
+| <img src="docs/screenshots/neonoled-beach-cats.jpg" width="300" alt="Beach Cats: two pixel-art cats on a towel by the sea"> | |
+
 ### k-notify
 
-Menu bar battery and mic alerts for Bluetooth mice, keyboards and headsets.
-It runs inside Hammerspoon:
+Menu bar battery and mic alerts for Bluetooth mice, keyboards and headsets (Apple silicon, macOS 13 or later):
 
 ```bash
-brew install --cask hammerspoon
-brew install knowlesy/tap/k-notify
+brew install --cask knowlesy/tap/k-notify
 ```
 
-Then follow the steps `brew` prints to load it from `~/.hammerspoon/init.lua`.
+<img src="docs/screenshots/k-notify.png" width="600" alt="k-notify: the list of battery and microphone alerts">
+
+Version 0.1.0 ran inside Hammerspoon. If you have it, run `brew uninstall --formula k-notify` first.
 
 ### mini-keys
 
@@ -35,6 +49,8 @@ Menu-bar app (ThreeButton) and the `padctl` and `usbwatch` tools for a cheap 3-k
 ```bash
 brew install --cask knowlesy/tap/mini-keys
 ```
+
+<img src="docs/screenshots/mini-keys.png" width="600" alt="ThreeButton: the actions set for each of the three keys">
 
 ## Contributing
 Please see the `CODEOWNERS` file. Contributions are welcome!
