@@ -22,7 +22,13 @@ Neon live wallpapers for OLED screens (macOS 26 or later):
 brew install --cask knowlesy/tap/neonoled
 ```
 
-<img src="docs/screenshots/neonoled.jpg" width="480" alt="NeonOLED: the Orbit Dial scene, neon rings on black">
+| Orbit Dial | Aurora Wireframe |
+| --- | --- |
+| <img src="docs/screenshots/neonoled-orbit-dial.jpg" width="300" alt="Orbit Dial: neon rings and marks on black"> | <img src="docs/screenshots/neonoled-aurora-wireframe.jpg" width="300" alt="Aurora Wireframe: a rippling neon grid under an aurora"> |
+| **Amber Ring** | **Edge Runner** |
+| <img src="docs/screenshots/neonoled-amber-ring.jpg" width="300" alt="Amber Ring: an orange ring in fine grey linework"> | <img src="docs/screenshots/neonoled-edge-runner.jpg" width="300" alt="Edge Runner: a light lapping the edge of the screen"> |
+| **Beach Cats** | |
+| <img src="docs/screenshots/neonoled-beach-cats.jpg" width="300" alt="Beach Cats: two pixel-art cats on a towel by the sea"> | |
 
 ### k-notify
 
