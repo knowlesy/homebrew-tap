@@ -1,6 +1,6 @@
 cask "k-bar" do
-  version "0.1.0"
-  sha256 "7cc45e8b0a8b94cecc8e81514dbd25f8028fcba6c088b810a0d170b9278f85cf"
+  version "0.2.0"
+  sha256 "9b1043d8d44a8a6e4fdc89a847670a615c1a16b4418fcc42468b01c16f64a785"
 
   url "https://github.com/knowlesy/homebrew-tap/releases/download/k-bar-v#{version}/k-bar-#{version}.zip"
   name "k-bar"
